@@ -28,9 +28,6 @@ $settings = getSettings();
 
   <div class="hero-content w-100">
     <div class="container">
-      <div class="hero-badge" data-aos="fade-down" data-aos-duration="800">
-        <i class="fas fa-hard-hat"></i> Bangalore's Trusted Builder Since 2014
-      </div>
       <h1 class="hero-title" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
         Building Dreams.<br><span>Delivering Excellence.</span>
       </h1>
