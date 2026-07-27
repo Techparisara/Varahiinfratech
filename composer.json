@@ -1,0 +1,7 @@
+{
+    "name": "varahi/infratech-website",
+    "description": "Varahi Infratech Construction Company Website",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}

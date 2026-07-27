@@ -1,0 +1,11 @@
+# Security: Deny access to sensitive files
+<FilesMatch "\.(sql|md|log|env)$">
+    Require all denied
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Error pages
+ErrorDocument 404 /404.php
+ErrorDocument 403 /403.php
