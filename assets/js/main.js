@@ -145,4 +145,60 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   }
+
+  // Testimonials Swiper
+  var testimonialSwiper = new Swiper('.testimonialSwiper', {
+    slidesPerView: 1,
+    spaceBetween: 30,
+    loop: true,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 1,
+      },
+      992: {
+        slidesPerView: 1,
+      },
+    },
+  });
+
+  // Service Card 3D Tilt Effect
+  var tiltCards = document.querySelectorAll('.service-card-tilt');
+  if (tiltCards.length > 0 && window.innerWidth > 991) {
+    tiltCards.forEach(function (card) {
+      card.addEventListener('mousemove', function (e) {
+        var rect = this.getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var y = e.clientY - rect.top;
+        var centerX = rect.width / 2;
+        var centerY = rect.height / 2;
+        var rotateX = (y - centerY) / 15;
+        var rotateY = (centerX - x) / 15;
+        this.style.transform = 'perspective(1000px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) translateY(-8px)';
+      });
+      card.addEventListener('mouseleave', function () {
+        this.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+      });
+    });
+  }
+
+  // Smooth reveal on scroll for stat numbers
+  var statObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('[data-aos]').forEach(function (el) {
+    statObserver.observe(el);
+  });
 });
