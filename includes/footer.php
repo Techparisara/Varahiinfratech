@@ -73,12 +73,6 @@
     </div>
 </footer>
 
-<a href="https://wa.me/<?= $settings['whatsapp_number'] ?? '919741355129' ?>" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-</a>
-<a href="tel:+919741355129" class="call-float" aria-label="Call Us">
-    <i class="fas fa-phone"></i>
-</a>
 <button id="backToTop" class="back-to-top" aria-label="Back to Top">
     <i class="fas fa-arrow-up"></i>
 </button>
