@@ -10,47 +10,45 @@ $settings = getSettings();
 ?>
 
 <section class="hero-section">
-    <img src="<?= BASE_URL ?>/assets/images/hero-bg.jpg" alt="Varahi Infratech Construction" class="hero-bg" loading="lazy">
+    <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('<?= BASE_URL ?>/assets/images/slider/h1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('<?= BASE_URL ?>/assets/images/slider/h2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('<?= BASE_URL ?>/assets/images/slider/h3.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('<?= BASE_URL ?>/assets/images/slider/h4.jpg');"></div>
+    </div>
     <div class="hero-overlay"></div>
     <div class="hero-content w-100">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-7">
-                    <div class="hero-badge">
-                        <i class="fas fa-hard-hat"></i> Trusted Since 2015
-                    </div>
-                    <h1 class="hero-title">
-                        Building Dreams.<br><span>Delivering Excellence.</span>
-                    </h1>
-                    <p class="hero-text">
-                        Varahi Infratech is a trusted construction and infrastructure company delivering residential, commercial, industrial, interior, and fabrication solutions with uncompromising quality, transparency, and on-time execution.
-                    </p>
-                    <div class="hero-buttons d-flex flex-wrap gap-3">
-                        <a href="<?= BASE_URL ?>/contact.php" class="btn btn-primary-custom">
-                            Get Free Consultation <i class="fas fa-arrow-right ms-2"></i>
-                        </a>
-                        <a href="<?= BASE_URL ?>/projects.php" class="btn btn-outline-custom">
-                            View Projects <i class="fas fa-eye ms-2"></i>
-                        </a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="hero-stat-item">
-                            <span class="hero-stat-number counter" data-target="150">0</span>
-                            <span class="hero-stat-label">Projects Completed</span>
-                        </div>
-                        <div class="hero-stat-item">
-                            <span class="hero-stat-number counter" data-target="10">0</span>
-                            <span class="hero-stat-label">Years Experience</span>
-                        </div>
-                        <div class="hero-stat-item">
-                            <span class="hero-stat-number counter" data-target="200">0</span>
-                            <span class="hero-stat-label">Happy Clients</span>
-                        </div>
-                        <div class="hero-stat-item">
-                            <span class="hero-stat-number counter" data-target="80">0</span>
-                            <span class="hero-stat-label">Skilled Professionals</span>
-                        </div>
-                    </div>
+            <h1 class="hero-title">
+                Building Dreams.<br><span>Delivering Excellence.</span>
+            </h1>
+            <p class="hero-text">
+                Varahi Infratech is a trusted construction and infrastructure company delivering residential, commercial, industrial, interior, and fabrication solutions with uncompromising quality, transparency, and on-time execution.
+            </p>
+            <div class="hero-buttons">
+                <a href="<?= BASE_URL ?>/contact.php" class="btn btn-primary-custom">
+                    Get Free Consultation <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+                <a href="<?= BASE_URL ?>/projects.php" class="btn btn-outline-custom">
+                    View Projects <i class="fas fa-eye ms-2"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number counter" data-target="150">0</span>
+                    <span class="hero-stat-label">Projects Completed</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number counter" data-target="10">0</span>
+                    <span class="hero-stat-label">Years Experience</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number counter" data-target="200">0</span>
+                    <span class="hero-stat-label">Happy Clients</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number counter" data-target="80">0</span>
+                    <span class="hero-stat-label">Skilled Professionals</span>
                 </div>
             </div>
         </div>

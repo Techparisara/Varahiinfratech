@@ -121,6 +121,17 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // Hero Slider
+  const slides = document.querySelectorAll('.hero-slide');
+  if (slides.length > 0) {
+    let current = 0;
+    setInterval(function () {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 5000);
+  }
+
   // Navbar close on mobile after click
   const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
   const navbarToggler = document.querySelector('.navbar-toggler');
