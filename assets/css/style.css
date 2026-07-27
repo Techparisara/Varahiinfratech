@@ -1302,53 +1302,6 @@ textarea.form-control-custom { min-height: 130px; resize: vertical; }
 }
 
 /* ==========================================
-   Responsive
-   ========================================== */
-
-@media (max-width: 991px) {
-  .hero-title { font-size: 2.5rem; }
-  .section-title { font-size: 2rem; }
-  .hero-stats { gap: 20px; }
-  .navbar-collapse {
-    background: rgba(15, 15, 26, 0.98);
-    padding: 20px;
-    border-radius: var(--radius-md);
-    margin-top: 10px;
-  }
-  .about-content .feature-list { grid-template-columns: 1fr; }
-  .page-header-content h1 { font-size: 2.2rem; }
-}
-
-@media (max-width: 767px) {
-  .hero-title { font-size: 2rem; }
-  .hero-text { font-size: 1rem; }
-  .section-padding { padding: 70px 0; }
-  .section-title { font-size: 1.7rem; }
-  .hero-stats { gap: 15px; }
-  .hero-stat-number { font-size: 1.5rem; }
-  .service-card { padding: 30px 20px; }
-  .cta-title { font-size: 1.8rem; }
-  .footer-top { padding: 50px 0 30px; }
-  .contact-form-wrapper { padding: 25px; }
-  .page-header { padding: 130px 0 70px; }
-  .page-header-content h1 { font-size: 1.8rem; }
-  .project-info-grid { grid-template-columns: 1fr; }
-  .about-image-wrapper img { min-height: 300px; }
-  .content-card { padding: 20px; }
-  .testimonial-card { padding: 25px; }
-}
-
-@media (max-width: 480px) {
-  .hero-title { font-size: 1.6rem; }
-  .hero-buttons .btn {
-    padding: 12px 24px;
-    font-size: 0.85rem;
-  }
-  .hero-stats { gap: 10px; }
-  .filter-btn { padding: 8px 16px; font-size: 0.8rem; }
-}
-
-/* ==========================================
    Home Page v2 - Enhanced Styles
    ========================================== */
 
@@ -1879,23 +1832,122 @@ textarea.form-control-custom { min-height: 130px; resize: vertical; }
   border-radius: 2px;
 }
 
-/* Responsive enhancements */
+/* ==========================================
+   Responsive - Consolidated
+   ========================================== */
+
 @media (max-width: 991px) {
+  .hero-content { padding: 180px 0 60px; }
+  .hero-title { font-size: 2.5rem; }
   .hero-stats {
+    padding: 20px;
+    gap: 15px;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
   }
-  .hero-stat-item { padding: 0 20px; }
+  .hero-stat-item { padding: 0 15px; }
+  .hero-stat-divider { display: none; }
+  .section-title { font-size: 2rem; }
+  .navbar-collapse {
+    background: rgba(15, 15, 26, 0.98);
+    padding: 20px;
+    border-radius: var(--radius-md);
+    margin-top: 10px;
+  }
+  .page-header-content h1 { font-size: 2.2rem; }
 }
+
 @media (max-width: 767px) {
-  .hero-stats { flex-direction: column; }
+  .hero-content { padding: 150px 0 50px; }
+  .hero-title { font-size: 2rem; }
+  .hero-text { font-size: 1rem; padding: 0 10px; }
+  .hero-stats {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 20px;
+    margin-top: 40px;
+  }
   .hero-stat-item { padding: 0; }
-  .cta-title { font-size: 1.8rem; }
-  .testimonial-card { padding: 25px; }
+  .hero-stat-number { font-size: 1.5rem; }
+  .hero-stat-icon { width: 42px; height: 42px; min-width: 42px; font-size: 1rem; }
+
+  .section-padding { padding: 70px 0; }
+  .section-title { font-size: 1.7rem; }
+  .section-text { font-size: 0.95rem; }
+
+  .about-image-main img { min-height: 280px; }
+  .about-experience-badge {
+    left: 10px;
+    bottom: 20px;
+    padding: 16px 24px;
+  }
+  .about-experience-badge .number { font-size: 2rem; }
+  .feature-list { grid-template-columns: 1fr; margin: 16px 0; }
   .about-dots { display: none; }
+
+  .service-card { padding: 30px 20px; }
+
+  .cta-section { padding: 80px 0; }
+  .cta-title { font-size: 1.8rem; }
+  .cta-text { font-size: 1rem; padding: 0 15px; }
+  .cta-btn, .cta-btn-outline { padding: 14px 28px; font-size: 0.9rem; }
+  .cta-buttons { flex-direction: column; align-items: center; }
+
+  .testimonial-card { padding: 25px; margin: 5px; }
+
+  .footer-top { padding: 50px 0 30px; }
+  .page-header { padding: 130px 0 70px; }
+  .page-header-content h1 { font-size: 1.8rem; }
+  .contact-form-wrapper { padding: 25px; }
+  .project-info-grid { grid-template-columns: 1fr; }
+  .content-card { padding: 20px; }
 }
+
 @media (max-width: 480px) {
+  .hero-content { padding: 130px 0 40px; }
   .hero-title { font-size: 1.6rem; }
-  .hero-buttons .btn { padding: 12px 24px; font-size: 0.85rem; }
+  .hero-text { font-size: 0.9rem; padding: 0 5px; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .hero-buttons .btn {
+    padding: 12px 24px;
+    font-size: 0.85rem;
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+  .hero-stats { margin-top: 30px; padding: 16px; gap: 12px; }
+  .hero-stat-number { font-size: 1.3rem; }
+  .hero-stat-label { font-size: 0.75rem; }
+  .hero-stat-icon { width: 36px; height: 36px; min-width: 36px; font-size: 0.85rem; }
+
+  .section-padding { padding: 50px 0; }
+  .section-title { font-size: 1.4rem; }
+  .section-subtitle { font-size: 0.75rem; letter-spacing: 2px; }
+
+  .service-card { padding: 24px 16px; }
+  .service-icon { width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 16px; }
+  .service-card h3 { font-size: 1.05rem; }
+
+  .why-card { padding: 20px; }
+  .why-icon { width: 50px; height: 50px; font-size: 1.2rem; }
+
+  .project-card-image img { height: 220px; }
+
+  .testimonial-card { padding: 20px; }
+  .testimonial-text { font-size: 0.9rem; }
+  .testimonial-author img { width: 40px; height: 40px; }
+
+  .cta-section { padding: 60px 0; }
+  .cta-title { font-size: 1.5rem; }
+  .cta-text { font-size: 0.9rem; }
+  .cta-btn, .cta-btn-outline { padding: 12px 24px; font-size: 0.85rem; width: 100%; max-width: 280px; justify-content: center; }
+
+  .filter-btn { padding: 8px 16px; font-size: 0.8rem; }
+  .navbar-brand img { height: 35px; }
+  .navbar-brand { font-size: 1.2rem; }
+
+  .swiper-pagination-bullet { width: 8px; height: 8px; }
+  .swiper-pagination-bullet-active { width: 24px; }
 }
