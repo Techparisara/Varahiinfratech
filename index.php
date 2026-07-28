@@ -91,18 +91,9 @@ $settings = getSettings();
       </div>
       <div class="col-lg-6" data-aos="fade-left" data-aos-duration="900">
         <span class="section-subtitle">About Us</span>
-        <h2 class="section-title">Crafting Your Dream is <span class="text-gradient">Our Joy.</span></h2>
-        <p class="section-text" style="margin:0 0 20px;">Varahi Infratech is a premier construction and infrastructure company based in Bangalore. With over a decade of experience, we have delivered 150+ projects spanning residential, commercial, industrial, interior, and fabrication domains.</p>
-        <p style="color: var(--gray-500); margin-bottom:20px;">We believe in transparent pricing, quality materials, and timely delivery. Our team of skilled professionals ensures every project meets the highest standards of excellence.</p>
-        <ul class="feature-list">
-          <li><i class="fas fa-check-circle"></i> Quality Guaranteed</li>
-          <li><i class="fas fa-check-circle"></i> On-Time Delivery</li>
-          <li><i class="fas fa-check-circle"></i> Transparent Pricing</li>
-          <li><i class="fas fa-check-circle"></i> Expert Team</li>
-          <li><i class="fas fa-check-circle"></i> Modern Technology</li>
-          <li><i class="fas fa-check-circle"></i> Customer Satisfaction</li>
-        </ul>
-        <a href="<?= BASE_URL ?>/about.php" class="btn btn-gold mt-3">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+        <h2 class="section-title">Building Spaces.<br><span class="text-gradient">Building Trust.</span></h2>
+        <p class="section-text">At Varahi Infratech, we provide complete construction and infrastructure solutions under one roof. From building material supply to turnkey construction, premium interior works, electrical and plumbing services, and MS & SS fabrication, we are committed to delivering quality, reliability, and on-time execution.</p>
+        <p style="color: var(--gray-500);">Whether it's a residential, commercial, office, retail, or hospitality project, our experienced team ensures every project is completed with precision and professionalism.</p>
       </div>
     </div>
   </div>
