@@ -584,25 +584,51 @@ ul { list-style: none; }
    Why Choose Us
    ========================================== */
 
+.whychoose-section {
+  background: linear-gradient(135deg, #0a1628 0%, #132240 50%, #0d1f3c 100%);
+  position: relative;
+  overflow: hidden;
+}
+.whychoose-section .section-title { color: #fff; }
+.whychoose-section .section-subtitle { color: rgba(255,255,255,0.6); }
+.whychoose-section .section-text { color: rgba(255,255,255,0.6); }
+
+.whychoose-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 30% 50%, rgba(200,164,92,0.04) 0%, transparent 50%),
+              radial-gradient(circle at 70% 50%, rgba(200,164,92,0.03) 0%, transparent 50%);
+  pointer-events: none;
+}
+
 .why-card {
-  background: var(--white);
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-radius: var(--radius-lg);
   padding: 30px;
   text-align: center;
   transition: var(--transition);
-  border: 1px solid var(--gray-200);
+  border: 1px solid rgba(255,255,255,0.15);
   height: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
 }
 .why-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-lg);
-  border-color: transparent;
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.12);
+  border-color: rgba(200,164,92,0.35);
+  background: rgba(255,255,255,0.12);
 }
 .why-icon {
   width: 64px;
   height: 64px;
-  background: linear-gradient(135deg, rgba(200,164,92,0.1) 0%, rgba(200,164,92,0.05) 100%);
-  border-radius: var(--radius-md);
+  background: rgba(200,164,92,0.15);
+  border: 1px solid rgba(200,164,92,0.25);
+  border-radius: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -614,15 +640,17 @@ ul { list-style: none; }
 .why-card:hover .why-icon {
   background: var(--gradient-gold);
   color: var(--white);
-  transform: scale(1.15) rotateY(180deg);
+  transform: scale(1.12) rotateY(180deg);
+  border-color: transparent;
 }
 .why-card h4 {
   font-size: 1.05rem;
   margin-bottom: 10px;
+  color: #fff;
 }
 .why-card p {
   font-size: 0.88rem;
-  color: var(--gray-500);
+  color: rgba(255,255,255,0.7);
   margin: 0;
 }
 
@@ -1828,8 +1856,11 @@ textarea.form-control-custom { min-height: 130px; resize: vertical; }
   max-width: 600px;
   margin: 0 auto;
   position: relative;
-  border: 1px solid rgba(200, 164, 92, 0.2);
-  background: linear-gradient(135deg, rgba(200,164,92,0.05) 0%, transparent 100%);
+  background: rgba(200,164,92,0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(200,164,92,0.25);
+  box-shadow: 0 8px 32px rgba(200,164,92,0.08);
 }
 .why-card-featured::before {
   content: '';
