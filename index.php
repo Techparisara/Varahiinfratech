@@ -54,7 +54,7 @@ $settings = getSettings();
         <div class="hero-stat-item">
           <div class="hero-stat-icon"><i class="fas fa-check-double"></i></div>
           <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="100">0</span>
+            <span class="hero-stat-number counter" data-target="100">0</span>%
             <span class="hero-stat-label">Work Quality</span>
           </div>
         </div>
@@ -62,7 +62,7 @@ $settings = getSettings();
         <div class="hero-stat-item">
           <div class="hero-stat-icon"><i class="fas fa-smile"></i></div>
           <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="99">0</span>
+            <span class="hero-stat-number counter" data-target="99">0</span>%
             <span class="hero-stat-label">Satisfaction Rate</span>
           </div>
         </div>
