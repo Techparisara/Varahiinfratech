@@ -52,6 +52,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (entry.isIntersecting) {
           const counter = entry.target;
           const target = parseInt(counter.getAttribute('data-target'));
+          const suffix = counter.getAttribute('data-suffix') || '';
           const duration = 2000;
           const step = Math.ceil(target / (duration / 16));
           let current = 0;
@@ -59,10 +60,10 @@ document.addEventListener('DOMContentLoaded', function () {
           const updateCounter = function () {
             current += step;
             if (current >= target) {
-              counter.textContent = target.toLocaleString();
+              counter.textContent = target.toLocaleString() + suffix;
               return;
             }
-            counter.textContent = current.toLocaleString();
+            counter.textContent = current.toLocaleString() + suffix;
             requestAnimationFrame(updateCounter);
           };
           updateCounter();
