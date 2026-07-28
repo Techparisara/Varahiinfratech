@@ -44,34 +44,26 @@ $settings = getSettings();
       </div>
       <div class="hero-stats" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
         <div class="hero-stat-item">
-          <div class="hero-stat-icon"><i class="fas fa-building"></i></div>
+          <div class="hero-stat-icon"><i class="fas fa-calendar-check"></i></div>
           <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="150">0</span>
-            <span class="hero-stat-label">Projects Completed</span>
+            <span class="hero-stat-number">5+</span>
+            <span class="hero-stat-label">Years Experience</span>
           </div>
         </div>
         <div class="hero-stat-divider"></div>
         <div class="hero-stat-item">
-          <div class="hero-stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="hero-stat-icon"><i class="fas fa-check-double"></i></div>
           <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="10">0</span>
-            <span class="hero-stat-label">Years Experience</span>
+            <span class="hero-stat-number counter" data-target="100">0</span>
+            <span class="hero-stat-label">Work Quality</span>
           </div>
         </div>
         <div class="hero-stat-divider"></div>
         <div class="hero-stat-item">
           <div class="hero-stat-icon"><i class="fas fa-smile"></i></div>
           <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="200">0</span>
-            <span class="hero-stat-label">Happy Clients</span>
-          </div>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat-item">
-          <div class="hero-stat-icon"><i class="fas fa-hard-hat"></i></div>
-          <div class="hero-stat-info">
-            <span class="hero-stat-number counter" data-target="80">0</span>
-            <span class="hero-stat-label">Skilled Professionals</span>
+            <span class="hero-stat-number counter" data-target="99">0</span>
+            <span class="hero-stat-label">Satisfaction Rate</span>
           </div>
         </div>
       </div>
