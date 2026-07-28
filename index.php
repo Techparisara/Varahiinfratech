@@ -70,10 +70,7 @@ $settings = getSettings();
     </div>
   </div>
 
-  <div class="scroll-indicator">
-    <div class="mouse"></div>
-    <span>Scroll to explore</span>
-  </div>
+
 </section>
 
 <!-- ==================== ABOUT SECTION ==================== -->
