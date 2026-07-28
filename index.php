@@ -83,7 +83,7 @@ $settings = getSettings();
             <img src="<?= BASE_URL ?>/assets/images/about.jpeg" alt="About Varahi Infratech" loading="lazy">
           </div>
           <div class="about-experience-badge">
-            <span class="number">10+</span>
+            <span class="number">5+</span>
             <span class="label">Years of<br>Excellence</span>
           </div>
           <div class="about-dots"></div>
