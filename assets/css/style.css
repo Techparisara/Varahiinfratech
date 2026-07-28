@@ -1565,6 +1565,7 @@ textarea.form-control-custom { min-height: 130px; resize: vertical; }
 /* Services Section v2 */
 .services-section {
   position: relative;
+  background: #088f8f;
 }
 .services-section::before {
   content: '';
